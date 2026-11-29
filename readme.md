@@ -216,6 +216,7 @@ Check out my [blog](https://nikolaskama.me/) and follow me on [Twitter](https://
 * [cointop](https://github.com/miguelmota/cointop) - The fastest and most interactive terminal based UI application for tracking cryptocurrencies.
 * [colorls](https://github.com/athityakumar/colorls) - Beautify the terminal's `ls` command, with color and font-awesome icons.
 * [ddgr](https://github.com/jarun/ddgr) - DuckDuckGo from the terminal.
+* [destiny-verify](https://github.com/karany97/destiny) - Zero-dependency MIT verification CLI checking EU CRA CycloneDX SBOMs, Trojan Source Unicode, MCP/GitHub Actions configs, C2PA provenance, and Apple Silicon GGUF memory budgets locally.
 * [df-show](https://github.com/roberthawdon/dfshow) - Interactive directory and file browser with a similar feel to the `ls` command.
 * [dockly](https://github.com/lirantal/dockly) - Docker console UI and Dashboard for quickly managing and inspecting  Containers and Services.
 * [dry](https://github.com/moncho/dry) - Docker manager for the terminal.
