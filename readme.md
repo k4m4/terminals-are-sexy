@@ -210,6 +210,7 @@ Check out my [blog](https://nikolaskama.me/) and follow me on [Twitter](https://
 * [add-gitignore](https://github.com/TejasQ/add-gitignore) - An interactive CLI that generates a .gitignore for your project based on your needs.
 * [asciinema](https://github.com/asciinema/asciinema) - Terminal session recorder.
 * [autojump](https://github.com/wting/autojump) - cd command that learns
+* [batchpack](https://github.com/quantumlgm/batchpack) - Fast CLI tool for batch image conversion, compression, resizing, and EXIF cleanup.
 * [bcal](https://github.com/jarun/bcal) - Storage conversion and expression calculator.
 * [buku](https://github.com/jarun/Buku) - command-line bookmark manager.
 * [byobu](http://byobu.co/) - Byobu is an open source text-based window manager and terminal multiplexer.
