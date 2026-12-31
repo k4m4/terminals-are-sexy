@@ -120,6 +120,7 @@ Check out my [blog](https://nikolaskama.me/) and follow me on [Twitter](https://
 * [GNOME Terminal](https://wiki.gnome.org/Apps/Terminal) - Terminal emulator for GNOME.
 * [GNU Screen](https://www.gnu.org/software/screen/) - Full-screen window manager that multiplexes a physical terminal between several processes.
 * [Go2Shell](https://zipzapmac.com/Go2Shell) - Opens a terminal window to the current directory in Finder.
+* [HolonTerm](https://github.com/nakaken0629/HolonTerm) - Cyberpunk terminal where ssh sessions open as windows floating in cyberspace, each inside its own sphere and joined by data cables.
 * [Hyper](https://github.com/zeit/hyper) - Terminal built on web technologies.
 * [iTerm2](https://github.com/gnachman/iTerm2) - Terminal emulator for macOS that does amazing things.
 * [KiTTY](http://kitty.9bis.net/) - Fork from version 0.70 of PuTTY, the best telnet / SSH client in the world.
